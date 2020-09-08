@@ -11,7 +11,9 @@ or even better
 
 `pip install lbt-dragonfly[cli] -U`
 
+![Installation ](https://user-images.githubusercontent.com/26113670/92467531-ad833880-f1c9-11ea-82e8-6564db8172f4.png)
 
+to confirm run:   
 
 `honeybee viz`
 
