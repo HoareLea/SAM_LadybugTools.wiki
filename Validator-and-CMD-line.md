@@ -4,12 +4,14 @@ There is a lot of amazing capability via command line:
 
 https://www.ladybug.tools/honeybee-core/docs/#honeybee-validate
 
-type following command to install it:
+type following command to install it:   
 `pip install -U honeybee-core[cli]`
 
 or even better
 
 `pip install lbt-dragonfly[cli] -U`
+
+
 
 `honeybee viz`
 
