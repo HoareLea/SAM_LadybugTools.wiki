@@ -20,13 +20,13 @@ to confirm run:
 and you should get a response:
 `viiiiiiiiiiiiizzzzzzzzz!`
 
-to honeybee validate model run following command but this one will not work due to space should be 
+to honeybee validate model schaema and geometry run following command but this one will not work due to space should be 
 
 WRONG => `honeybee validate model "C:\Users\USERNAME\Desktop\SAM\2020-08-31 Revit\SAM_Model.hbjson"` 
 
 here is correct
 
-`honeybee validate model-geometryC:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\test2.json`
+`honeybee validate model C:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\test2.json`
 
 command to simulate model   
 `honeybee-energy simulate model C:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\SAM_Model.hbjson C:\EnergyPlusV9-2-0\WeatherData\USA_CA_San.Francisco.Intl.AP.724940_TMY3.epw`
