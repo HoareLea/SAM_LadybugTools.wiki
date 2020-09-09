@@ -26,7 +26,7 @@ WRONG => `honeybee validate model "C:\Users\USERNAME\Desktop\SAM\2020-08-31 Revi
 
 here is correct
 
-`honeybee validate model C:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\test2.json`
+`honeybee validate model-geometryC:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\test2.json`
 
 command to simulate model   
 `honeybee-energy simulate model C:\Users\DengusiakM\Desktop\SAM\2020-09-05_LB_Test\SAM_Model.hbjson C:\EnergyPlusV9-2-0\WeatherData\USA_CA_San.Francisco.Intl.AP.724940_TMY3.epw`
