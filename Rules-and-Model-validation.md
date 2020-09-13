@@ -1,7 +1,10 @@
-1. Install Current Version in GH   
+1. Install   
 https://github.com/ladybug-tools/lbt-grasshopper/blob/master/installer.gh
 
-2. Update Current Script 
+2. Update to Current GH version 
+Run the **LB Versioner** component    
+
+3. Update Current Script 
 Run the **LB Sync Grasshopper File** component    
 
 _For the geometry within a honeybee schema file to be valid, there are 5 geometry rules that must be respected:_   
