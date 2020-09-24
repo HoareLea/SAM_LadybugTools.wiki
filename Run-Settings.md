@@ -10,3 +10,7 @@ _Use of the PixelCounting method requires some overhead in passing instructions 
 _Some computers have multiple GPUs. In this case, the highest performance GPU is not always used by default. You may want to select which GPU is used when running EnergyPlus by setting the graphics performance preferences on your computer._
 
 ![hardware set up ](https://user-images.githubusercontent.com/26113670/92468087-8842fa00-f1ca-11ea-8e98-ec3b14365898.png)
+
+
+currently, ignore this warning - will be fixed in next OS release
+https://user-images.githubusercontent.com/26113670/94119455-d866c100-fe46-11ea-8952-a69498225011.png
