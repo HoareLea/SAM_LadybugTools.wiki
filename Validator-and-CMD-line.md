@@ -20,7 +20,7 @@ to confirm run:
 and you should get a response:
 `viiiiiiiiiiiiizzzzzzzzz!`
 
-to honeybee validate model schaema and geometry run following command but this one will not work due to space should be 
+to honeybee validate model schema and geometry run following command but this one will not work due to space should be 
 
 WRONG => `honeybee validate model "C:\Users\USERNAME\Desktop\SAM\2020-08-31 Revit\SAM_Model.hbjson"` 
 
