@@ -20,4 +20,7 @@ required for DesignDay generation:
 `Zone Outdoor Air Drybulb Temperature`  
 `Zone Outdoor Air Wetbulb Temperature`  
 `Zone People Occupant Count`  
+`Zone Thermostat Air Temperature`  
+`Zone Thermostat Heating Setpoint Temperature`  
+`Zone Thermostat Cooling Setpoint Temperature`  
 
