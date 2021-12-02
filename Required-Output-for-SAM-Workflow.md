@@ -23,7 +23,7 @@ required for DesignDay generation:
 `Zone Thermostat Air Temperature`  
 `Zone Thermostat Heating Setpoint Temperature`  
 `Zone Thermostat Cooling Setpoint Temperature`  
-Zone Ideal Loads Supply Air Sensible Heating Rate
+`Zone Ideal Loads Supply Air Sensible Heating Rate`  
 `Zone Ideal Loads Supply Air Latent Heating Rate`  
 `Zone Ideal Loads Supply Air Total Heating Rate`  
 `Zone Ideal Loads Supply Air Sensible Cooling Rate`  
